@@ -15,8 +15,25 @@ To write a Python program that accepts a string and removes the character at a s
 8. Print the final result.
 
 ## 💻 Program
-Add Code Here
+
+def remove(a,n):
+  
+  for i in range(0,len(a)):
+      
+   if ( i != n ):
+        
+   print(a[i],end='')
+
+a=input()
+
+n=int(input())
+
+remove(a,n)
 
 ## Output
 
+<img width="1347" height="417" alt="image" src="https://github.com/user-attachments/assets/bed156c2-0972-4346-89df-fd63cdeed2e4" />
+
 ## Result
+
+Thus the python program has been successfully executed
